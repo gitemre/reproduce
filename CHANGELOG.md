@@ -4,6 +4,14 @@ All notable changes to `reproduce` are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- The reader pass turns a captured reporter payload into a `recorded` observation even when the test
+  passes; an empty `observations` array is correct only when no payload was captured. An incomplete
+  recorded pass gets one reader redo, and the reader receives `reported-events.md` for a recorded run.
+
 ## [1.2.1] - 2026-11-03
 
 ### Added

@@ -46,6 +46,9 @@ the `fatal` flag, and the reporter symbol that was called. `observed.json` write
 `kind: "recorded"` and a `reporter` string; the frames start at the reporter call, so the first app frame is
 the function that recorded.
 
+A passed test with a captured payload is a completed run with one recorded observation, never an empty
+`observations` array; the reader writes it even though nothing threw.
+
 The type is the transport's, not the app's: the same transport names every recorded error the same way. It
 matches by transport and carries no other signal.
 
